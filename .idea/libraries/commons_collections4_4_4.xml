@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="commons-collections4-4.4">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/TheFreshChoice/src/main/resources/Helper/commons-collections4-4.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/TheFreshChoice/src/main/resources/Helper/commons-digester-2.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/TheFreshChoice/src/main/resources/Helper/commons-logging-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/TheFreshChoice/src/main/resources/Helper/jasperreports-7.0.3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

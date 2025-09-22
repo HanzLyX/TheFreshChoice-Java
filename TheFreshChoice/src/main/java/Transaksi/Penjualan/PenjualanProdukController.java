@@ -178,6 +178,7 @@ public class PenjualanProdukController implements Initializable {
         txtUangDibayar.addEventFilter(KeyEvent.KEY_TYPED, event -> {
             if (!event.getCharacter().matches("[0-9]")) {
                 event.consume();
+
             }
 
             if (txtUangDibayar.getText() != null && txtUangDibayar.getText().length() > 20) {
